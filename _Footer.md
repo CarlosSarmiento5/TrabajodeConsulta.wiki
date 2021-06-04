@@ -60,3 +60,9 @@ DIFERENCIAS ENTRE THREAD MODEL VS ACTOR MODEL
 https://doc.akka.io/docs/akka/2.5/guide/actors-intro.html?language=scala
 https://medium.com/@KtheAgent/actor-model-in-nutshell-d13c0f81c8c7
 https://www.geeksforgeeks.org/thread-models-in-operating-system/
+
+
+
+VIDEO YOUTUBE
+https://youtu.be/wp10ayt2ei8
+
